@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BSCS-V-A (M) — Timetable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sheet">
+    <header class="sheet-head">
+      <h1>BSCS-V-A (M)</h1>
+      <div class="meta">Air Uni</div>
+    </header>
+
+    <table class="tt">
+      <!-- Equal widths: one day column + six time slots -->
+      <colgroup>
+        <col class="col-day" />
+        <col class="col-slot" />
+        <col class="col-slot" />
+        <col class="col-slot" />
+        <col class="col-slot" />
+        <col class="col-slot" />
+        <col class="col-slot" />
+      </colgroup>
+
+      <thead>
+        <tr>
+          <th class="daycol"></th>
+          <th>08:00–09:20<br><span>8:00–9:20</span></th>
+          <th>09:20–10:40<br><span>9:20–10:40</span></th>
+          <th>10:40–12:00<br><span>10:40–12:00</span></th>
+          <th>12:00–01:20<br><span>12:00–1:20</span></th>
+          <th>01:20–02:40<br><span>1:20–2:40</span></th>
+          <th>02:40–04:00<br><span>2:40–4:00</span></th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- MONDAY -->
+        <tr>
+          <th class="day">Mo</th>
+          <td class="slot empty"></td>
+          <td class="slot">
+            <div class="title">Linear Algebra</div>
+            <div class="sub">Maths — Dr Waqas Sarwar Abbasi</div>
+            <div class="code">CS-304 (Morning)</div>
+          </td>
+          <td class="slot lab" colspan="2">
+            <div class="title">Operating System Lab</div>
+            <div class="sub">CS — Mr Sohaib Masood</div>
+            <div class="code">Lab 12 · C Block (2nd Floor) (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Full Stack Web Development</div>
+            <div class="sub">CS — Mr Obaid ullah Khan</div>
+            <div class="code">CS-301 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr>
+          <th class="day">Tu</th>
+          <td class="slot lab" colspan="2">
+            <div class="title">Full Stack Web Development Lab</div>
+            <div class="sub">Lab 6 · A Block (Morning)</div>
+            <div class="code">CS — Ms Amna Tariq</div>
+          </td>
+          <td class="slot">
+            <div class="title">Design and Analysis of Algorithms</div>
+            <div class="sub">CS — Dr Mehdi Hassan</div>
+            <div class="code">CS-304 (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Artificial Intelligence</div>
+            <div class="sub">CS — Dr Hafiz Ahmad Jalal</div>
+            <div class="code">CS-305 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+          <td class="slot empty"></td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr>
+          <th class="day">We</th>
+          <td class="slot lab" colspan="2">
+            <div class="title">Artificial Intelligence Lab</div>
+            <div class="sub">Lab 6 · A Block (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Operating Systems</div>
+            <div class="sub">CS — Mr Sohaib Masood</div>
+            <div class="code">CS-303 (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Full Stack Web Development</div>
+            <div class="sub">CS — Mr Obaid ullah Khan</div>
+            <div class="code">CS-306 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+          <td class="slot empty"></td>
+        </tr>
+
+        <!-- THURSDAY -->
+        <tr>
+          <th class="day">Th</th>
+          <td class="slot">
+            <div class="title">Linear Algebra</div>
+            <div class="sub">Maths — Dr Waqas Sarwar Abbasi</div>
+            <div class="code">CYS-204 (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Artificial Intelligence</div>
+            <div class="sub">CS — Dr Hafiz Ahmad Jalal</div>
+            <div class="code">CS-305 (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Design and Analysis of Algorithms</div>
+            <div class="sub">CS — Dr Mehdi Hassan</div>
+            <div class="code">CS-301 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+          <td class="slot">
+            <div class="title">Introduction to Management</div>
+            <div class="sub">AUSOM — Dr Zameer Ul Hassan (VFM)</div>
+            <div class="code">CYS-205 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+        </tr>
+
+        <!-- FRIDAY -->
+        <tr>
+          <th class="day">Fr</th>
+          <td class="slot">
+            <div class="title">Introduction to Management</div>
+            <div class="sub">AUSOM — Dr Zameer Ul Hassan (VFM)</div>
+            <div class="code">CS-306 (Morning)</div>
+          </td>
+          <td class="slot">
+            <div class="title">Operating Systems / Advisory</div>
+            <div class="sub">CS — Mr Sohaib Masood / Dr Ayesha Saadia</div>
+            <div class="code">CYS-203 (Morning)</div>
+          </td>
+          <td class="slot empty"></td>
+          <td class="slot">
+            <div class="title">Design and Analysis of Algorithms</div>
+            <div class="sub">CS — Dr Mehdi Hassan</div>
+          </td>
+          <td class="slot">
+            <div class="title">Introduction to Management</div>
+            <div class="sub">AUSOM — Dr Zameer Ul Hassan (VFM)</div>
+          </td>
+          <td class="slot empty"></td>
+        </tr>
+      </tbody>
+    </table>
+
+  
+  </div>
+</body>
+</html>

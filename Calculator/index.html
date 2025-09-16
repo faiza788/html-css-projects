@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Table Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="calc" role="application" aria-label="Calculator">
+      <div class="brand">
+        <span>Calculator</span>
+      </div>
+
+      <!-- Display -->
+      <div class="screen">
+        <div class="history"></div>
+        <div class="value">0</div>
+      </div>
+
+      <!-- Table Keys -->
+      <table class="keys">
+        <tr>
+          <td colspan="2"><button class="btn util danger" data-key="clear">AC</button></td>
+          <td><button class="btn util" data-key="del">DEL</button></td>
+          <td><button class="btn op" data-key="÷">÷</button></td>
+        </tr>
+        <tr>
+          <td><button class="btn" data-key="7">7</button></td>
+          <td><button class="btn" data-key="8">8</button></td>
+          <td><button class="btn" data-key="9">9</button></td>
+          <td><button class="btn op" data-key="×">×</button></td>
+        </tr>
+        <tr>
+          <td><button class="btn" data-key="4">4</button></td>
+          <td><button class="btn" data-key="5">5</button></td>
+          <td><button class="btn" data-key="6">6</button></td>
+          <td><button class="btn op" data-key="-">−</button></td>
+        </tr>
+        <tr>
+          <td><button class="btn" data-key="1">1</button></td>
+          <td><button class="btn" data-key="2">2</button></td>
+          <td><button class="btn" data-key="3">3</button></td>
+          <td><button class="btn op" data-key="+">+</button></td>
+        </tr>
+        <tr>
+          <td><button class="btn" data-key="±">±</button></td>
+          <td><button class="btn" data-key="0">0</button></td>
+          <td><button class="btn" data-key=".">.</button></td>
+          <td><button class="btn equal" data-key="=">=</button></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
